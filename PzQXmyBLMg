@@ -1,0 +1,12 @@
+```python
+import random
+
+team_a = ['John', 'Alice', 'Mike', 'Emily', 'Tom']
+team_b = ['Sarah', 'David', 'Linda', 'Kevin', 'Sophia']
+
+random.shuffle(team_a)
+random.shuffle(team_b)
+
+for i in range(len(team_a)):
+    print(f"{team_a[i]} will be partnering with {team_b[i]} for the team project.")
+```
